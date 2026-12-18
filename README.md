@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🔐 iOS-TikTok-SSL-Pinning-Bypass
-📡 Capture and inspect TikTok's network traffic on iOS — no jailbreak required.
+SSL pinning bypass for TikTok on iOS to inspect HTTPS traffic on non-jailbroken devices.
 
 > 💡 **GOOD NEWS:** You do **not** need a jailbroken device to use this! It works flawlessly on **non-jailbroken** devices and has been successfully tested using **Mitmproxy**.
 
@@ -10,14 +10,14 @@
 ---
 
 ## 📌 Latest Bypassed and Tested App Details
-- App version: **47.0.0**
+- App version: **48.2.0**
 - Tools Used for test: [Mitmproxy](https://mitmproxy.org/), [Reqable](https://reqable.com/).
 - For any inquiries, please contact me on Telegram [https://t.me/SHAJON](https://t.me/SHAJON)
 
 ---
 
 ## 🎥 Evidence
-![TikTok iOS](assets/v47.0.0.jpg)
+![TikTok iOS](assets/v48.2.0.png)
 
 ---
 
@@ -52,11 +52,17 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2" align="center"><code>com.zhiliaoapp.musically</code></td>
-      <td align="center">47.0.0</td>
+      <td rowspan="3" align="center"><code>com.zhiliaoapp.musically</code></td>
+      <td align="center">48.2.0</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
+    </tr>
+    <tr>
+      <td align="center">47.0.0</td>
+      <td align="center">✅ Bypassed</td>
+      <td align="center">✅ Yes</td>
+      <td align="center"><a href="https://github.com/shajon-dev/iOS-TikTok-SSL-Pinning-Bypass/releases">Download Link</a></td>
     </tr>
     <tr>
       <td align="center">46.3.0</td>
@@ -80,17 +86,19 @@
 ---
 
 ## 📱 Requirements
-1. 📱 **Operating System:** iOS or iPadOS 17.0 and above.
-2. 🔓 **Device Status:** Non-jailbroken devices are fully supported (no jailbreak required).
+1. 📱 **Operating System:** iOS or iPadOS 16.3 and above.
+2. 🔓 **Device Status:** Works on standard **non-jailbroken** devices (no jailbreak required; jailbroken devices are also supported).
 3. 🔄 **Traffic Analysis Tools:** A proxy tool for network traffic interception, such as [Mitmproxy](https://mitmproxy.org/) or [Reqable](https://reqable.com/).
 
 ---
 
 ## 🔧 Setup Process
- 1. ⬇️ **Download the IPA file** from the repository's Releases section.
- 2. 🔄 **Install the IPA** using [Feather](https://github.com/CLARATION/Feather) or [Ksign](https://github.com/Nyasami/Ksign). *(Note: Use your personal certificate. Do NOT use public iOS IPA signing certificates.)*
+ 1. ⬇️ **Download the IPA file** from our Telegram bot ([https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)).
+ 2. 🔄 **Install the IPA** using any IPA signer app from **[https://sign.shajon.dev/](https://sign.shajon.dev/)** to sign and install the `.ipa` on your device.
+    - 🎥 *Need help installing?* Open **[https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)** and check the **Tutorial** section for a step-by-step video guide.
  3. ⚙️ **Configure the local proxy** (e.g., mitmproxy) in your device's Wi-Fi settings.
- 4. 🚀 **Open the TikTok app**. You will immediately see a popup: *"Allow 'TikTok' to find devices on local networks?"*. ⚠️ You **MUST** tap **Allow**. Once allowed, all traffic will be seamlessly captured in `mitmproxy/mitmweb` without any issues.
+ 4. 🚀 **Open the TikTok app**. You will immediately see a popup: **"Allow 'TikTok' to find devices on local networks?"**.
+ ⚠️ You **MUST** tap **Allow**. Once allowed, all traffic will be seamlessly captured in `mitmproxy/mitmweb` without any issues.
 
 ---
 
